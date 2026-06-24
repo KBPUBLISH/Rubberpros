@@ -23,7 +23,7 @@ export function Hero() {
         <motion.div
           key={surface.id}
           className="absolute inset-0"
-          initial={{ opacity: 0, scale: 1.08 }}
+          initial={false}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0 }}
           transition={{ opacity: { duration: 1.1 }, scale: { duration: 6 } }}
@@ -42,7 +42,7 @@ export function Hero() {
 
       <div className="relative z-10 mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-5 pb-12 pt-32 sm:px-8 sm:pb-16">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
           className="mb-6 flex items-center gap-3"
@@ -54,7 +54,7 @@ export function Hero() {
         </motion.div>
 
         <motion.h1
-          initial={{ opacity: 0, y: 30 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.3 }}
           className="max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight text-cream text-balance sm:text-7xl lg:text-[5.5rem]"
@@ -65,7 +65,7 @@ export function Hero() {
         </motion.h1>
 
         <motion.p
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
           className="mt-6 max-w-xl text-lg leading-relaxed text-cream/80"
@@ -75,7 +75,7 @@ export function Hero() {
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={false}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.65 }}
           className="mt-9 flex flex-wrap items-center gap-4"
@@ -106,7 +106,7 @@ export function Hero() {
             <AnimatePresence mode="wait">
               <motion.span
                 key={surface.id}
-                initial={{ opacity: 0, y: 10 }}
+                initial={false}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -10 }}
                 transition={{ duration: 0.4 }}
